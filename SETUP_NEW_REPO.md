@@ -53,3 +53,4 @@ git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
 - Don't commit sensitive API keys or credentials
 - The `.env.example` file can be committed as a template
 
+
